@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Caches
+**/.cache/
+.cache/
+
+# Build outputs
+build/
+dist/
+
+# Large files
+*.mp4
+*.mov
